@@ -1,6 +1,7 @@
 # ClientFlow — Multi-Tenant CRM Management SaaS
 
-**Tagline:** *Manage Leads. Build Relationships. Close Deals.*
+**Tagline:** *Manage Leads. Build Relationships. Close Deals.*  
+**Live Deployment:** https://clientflow-crm-pi.vercel.app
 
 ClientFlow is a production-ready, full-stack multi-tenant CRM Management System built with **Next.js App Router**, **TypeScript**, **Tailwind CSS**, **Prisma ORM**, **PostgreSQL**, **Better Auth**, **Recharts**, and **TanStack Table**, styled with a Soft 3D / Claymorphism-inspired Neumorphic UI across Light and Dark themes.
 
@@ -16,13 +17,18 @@ ClientFlow enables independent companies (tenants) to manage their entire revenu
 
 ---
 
-## 2. Visual References
+## 2. UI Design Showcase (Light & Dark Themes)
 
-The UI design tokens and dashboard hierarchy are inspired by the three reference PNG mockups located in the project root:
+ClientFlow's visual design system, Soft 3D claymorphic surfaces, typography, and dashboard hierarchy are built around the following Light and Dark theme UI reference designs:
 
-- `a_polished_modern_saas_crm_dashboard_ui_mockup_in.png` (Light Theme reference)
-- `wide_modern_3d_soft_neumorphism_saas_crm_dashboar.png` (Wide Soft 3D Neumorphism Light reference)
-- `a_polished_modern_dark_themed_ui_dashboard_screens.png` (Dark Theme reference)
+### Light Theme — Soft Lavender Claymorphism
+![ClientFlow Light Theme Dashboard UI](./a_polished_modern_saas_crm_dashboard_ui_mockup_in.png)
+
+### Wide Soft 3D Neumorphic Layout
+![ClientFlow Wide Soft 3D Neumorphism UI](./wide_modern_3d_soft_neumorphism_saas_crm_dashboar.png)
+
+### Dark Theme — Deep Navy & Violet Elevation
+![ClientFlow Dark Theme Dashboard UI](./a_polished_modern_dark_themed_ui_dashboard_screens.png)
 
 ---
 
